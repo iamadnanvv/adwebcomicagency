@@ -3,21 +3,18 @@
     {
       "source": "/favicon.ico",
       "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/svg+xml"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
+        { "key": "Content-Type", "value": "image/svg+xml" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
       ]
     }
   ],
   "rewrites": [
-    {
-      "source": "/favicon.ico",
-      "destination": "/favicon.svg"
-    }
+    { "source": "/favicon.ico", "destination": "/favicon.svg" },
+    { "source": "/services/web-design-development", "destination": "/services/web-design-development/index.html" },
+    { "source": "/services/ecommerce-development", "destination": "/services/ecommerce-development/index.html" },
+    { "source": "/services/pwa-development", "destination": "/services/pwa-development/index.html" },
+    { "source": "/services/graphic-design-branding", "destination": "/services/graphic-design-branding/index.html" },
+    { "source": "/services/ai-automation-agents", "destination": "/services/ai-automation-agents/index.html" },
+    { "source": "/locations/kozhikode-ulliyeri", "destination": "/locations/kozhikode-ulliyeri/index.html" }
   ]
 }

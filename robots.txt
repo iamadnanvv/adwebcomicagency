@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adwebcomicagency.vercel.app/sitemap.xml
