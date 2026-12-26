@@ -3,10 +3,17 @@ document.addEventListener("click", function (event) {
   if (!link) return;
 
   const target = link.getAttribute("href");
-  const isHome = location.pathname === "/" || location.pathname.endsWith("/index.html");
+  const isHome = location.pathname === "/" || location.pathname === "/index.html";
 
   if (!isHome) {
     event.preventDefault();
-    location.href = "index.html" + target;
+    location.href = "/" + target;
   }
 });
+
+if (!document.querySelector('script[src="/site.js"]')) {
+  const siteScript = document.createElement("script");
+  siteScript.src = "/site.js";
+  siteScript.defer = true;
+  document.head.appendChild(siteScript);
+}

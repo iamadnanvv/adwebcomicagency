@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://adwebcomicagency.vercel.app/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/ar/</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/pricing</loc></url>
-  <url><loc>https://adwebcomicagency.vercel.app/gallery</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/services/web-design-development</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/services/ecommerce-development</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/services/pwa-development</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/services/graphic-design-branding</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/services/ai-automation-agents</loc></url>
   <url><loc>https://adwebcomicagency.vercel.app/locations/kozhikode-ulliyeri</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/services/landing-page-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/services/custom-web-application-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/real-estate-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/restaurant-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/supermarket-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/retail-ecommerce-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/interior-design-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/industries/corporate-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/uae-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/dubai-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/saudi-arabia-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/riyadh-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/jeddah-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/bahrain-website-development/</loc></url>
+  <url><loc>https://adwebcomicagency.vercel.app/locations/manama-website-development/</loc></url>
 </urlset>
